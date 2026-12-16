@@ -1,6 +1,6 @@
 <!-- <h2 id="Selected publications" style="margin: 2px 0px -15px;">Selected Publications</h2> -->
 
-<h2 id="Selected publications" style="margin: 12px 0px -15px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+<h2 id="Selected publications" style="margin: 1px 0px -15px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
   <span>Selected Publications</span>
   <a href="https://scholar.google.com/citations?user=Zck_72MAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center;">
     <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3DZck_72MAAAAJ%26hl%3Den&search=%3Ctd+class%3D%22gsc_rsb_std%22%3E%28%5B%5E%3C%5D%2B%29%3C%2Ftd%3E&replace=%241&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=google%20citations&cacheSeconds=3600" alt="Google Scholar citations" style="height: 20px; vertical-align: middle;">
