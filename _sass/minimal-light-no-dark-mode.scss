@@ -217,7 +217,10 @@ h2 {
   font-weight: 500;
   margin:2px 0px 15px;
   font-size: 157%;
+  border-bottom: none !important;
 }
+
+
 
 p, ul, ol, table, pre, dl {
   margin:0 0 20px;
@@ -535,3 +538,5 @@ footer {
   display:none;
   font-family: monospace;
 }
+
+
