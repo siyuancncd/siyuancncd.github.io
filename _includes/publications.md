@@ -1,4 +1,11 @@
-<h2 id="Selected publications" style="margin: 2px 0px -15px;">Selected Publications</h2>
+<!-- <h2 id="Selected publications" style="margin: 2px 0px -15px;">Selected Publications</h2> -->
+
+<h2 id="Selected publications" style="margin: 2px 0px -15px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+  <span>Selected Publications</span>
+  <a href="https://scholar.google.com/citations?user=Zck_72MAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center;">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsiyuancncd%2Fsiyuancncd.github.io%2Fmain%2Fassets%2Fscholar.json&style=flat&logo=googlescholar&logoColor=4285F4&labelColor=e8e8e8&color=9cf" alt="google citations" style="height: 20px; vertical-align: middle;">
+  </a>
+</h2>
 
 /**Preprint**/
 
